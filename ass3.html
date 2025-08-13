@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Image Loader</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    .image-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    img {
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      width: 360px;
+      height: 360px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <h1>Movie Images (ID 5 to 14)</h1>
+  <div class="image-container" id="images"></div>
+
+  <script>
+    const container = document.getElementById('images');
+    const baseUrl = 'https://via.assets.so/movie.png';
+
+    for (let id = 5; id <= 14; id++) {
+      const img = document.createElement('img');
+      img.src = `https://static.india.com/wp-content/uploads/2025/08/Untitled-design-2025-08-12T141825.148.png?impolicy=Medium_Widthonly&w=700`;
+      img.alt = `Movie Image ${id}`;
+      container.appendChild(img);
+    }
+  </script>
+</body>
+</html>
